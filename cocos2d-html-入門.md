@@ -46,6 +46,11 @@ http://www.cocos2d-x.org/html5-samples/samples/tests/index.html
 サンプルの中で「この実装どうなってるんだろう？」って思ったらここで実装を確認できる。
 
 https://github.com/cocos2d/cocos2d-js-tests/tree/master/tests
+
+APIリファレンスはこちら
+
+http://www.cocos2d-x.org/reference/html5-js/V2.2.1/index.html
+
 ## クラスの作り方
 cocos2dは継承をサポートしている。
 
@@ -67,6 +72,11 @@ var Player = Entity.extend({...});
 ```
 
 って感じで書く。
+
+
+cc っていうのは（たぶんcocosの略）cocos2dが用意してるオブジェクトで、
+
+基本的にcocos2dのクラス/メソッドはcc.を付けて呼び出す。
 
 
 ## 毎フレームごとに処理をさせたい
