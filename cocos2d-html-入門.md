@@ -38,7 +38,14 @@ cocos2dの全般設定を行っている。
 
 追加する度にcocos2d.jsにパスを追加するのを忘れずに。
 
+## cocos2dでなにができるのか知りたい
+ここのデモページでひと通り確認できる。
 
+http://www.cocos2d-x.org/html5-samples/samples/tests/index.html
+
+サンプルの中で「この実装どうなってるんだろう？」って思ったらここで実装を確認できる。
+
+https://github.com/cocos2d/cocos2d-js-tests/tree/master/tests
 ## クラスの作り方
 cocos2dは継承をサポートしている。
 
