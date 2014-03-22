@@ -37,3 +37,30 @@ bin下にスクリプトを置いてるので以下を叩くだけでOKです。
 ```
 % ./bin/run_test.sh
 ```
+
+
+# TIPS
+
+## メソッドをスタブ化したい
+sinonを使うことでテストに関係ないメソッドをスタブすることができます。
+
+例えばこういうDBアクセスを伴うメソッドがある場合に、
+```javascript
+var Hoge = function() {};
+Hoge.prototype.getValue() {
+   return this.getValueFromDB()
+}
+Hoge.prototype.getValueFromDB = function() {
+  // DBにアクセスする処理
+}
+
+```
+
+テストでこう書くことによって、getValueFromDBの振る舞いを変えることができます。
+```
+it('testGetValue', function() {
+   sinon.stub(Hoge, 'getValueFromDB').returns('moge'); // かならず'moge'が返る。
+});
+```
+
+ビムクエだとsocket通信が入る処理が邪魔になる場合が多いので、そういうときはスタブ化するといい感じにテストを実行できると思います。
