@@ -8,6 +8,11 @@
 # 書き方
 テストの記法構造は以下のとおりです。
 ```javascript
+// この3つはどのテストファイルでも必ずrequireすること。
+var init = require('beamQuest/init'),
+    expect = require('expect.js'),
+    sinon = require('sinon');
+
 describe('テストのタイトル', function() {
    beforeEach(function() {
       // テストケースごとに実行する前処理
