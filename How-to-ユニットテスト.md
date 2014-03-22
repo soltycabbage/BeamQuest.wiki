@@ -45,7 +45,18 @@ bin下にスクリプトを置いてるので以下を叩くだけでOKです。
 
 
 # TIPS
+## expectについて
+結果のアサーションにはexpect.jsを用いています。
 
+書き方としてはいろいろありますが、to.be()を使うことが多いです。
+
+```javascript
+expect(actual).to.be(expected); // actual === expectedなら成功
+expect(actual).to.be.greaterThan(expected); // actual > expectedなら成功
+expect(actual).to.be.lessThan(expected); // actual < expectedなら成功
+```
+
+その他の書き方については [expect.js documentation](https://github.com/LearnBoost/expect.js/)を参考にしてください。
 ## メソッドをスタブ化したい
 sinonを使うことでテストに関係ないメソッドをスタブすることができます。
 
