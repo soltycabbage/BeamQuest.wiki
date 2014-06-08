@@ -1,0 +1,78 @@
+## 初期設定
+
+```
+$ npm install -g grunt-cli bower
+```
+
+## クライアントサイド側 js ライブラリ更新方法
+
+bower.json のバージョンを新しいものに変えて `bower update` して追加されたファイルごとコミットしてください．
+
+例
+
+```diff
+diff --git a/bower.json b/bower.json
+index fb02766..500cfcc 100644
+--- a/bower.json
++++ b/bower.json
+@@ -2,7 +2,7 @@
+   "name": "MyApplication",
+   "dependencies": {
+     "cocos2d-html5": "Cocos2d-html5-v2.2.2",
+-    "underscore": "1.5.2",
++    "underscore": "1.6.0",
+     "jquery": "1.11.0-beta2",
+     "jquery-ui": "1.10.4"
+   }
+diff --g
+```
+
+```
+$ bower update
+bower cocos2d-html5#Cocos2d-html5-v2.2.2           cached git://github.com/cocos2d/cocos2d-html5.git#Cocos2d-html5-v2.2.2
+bower cocos2d-html5#Cocos2d-html5-v2.2.2         validate Cocos2d-html5-v2.2.2 against git://github.com/cocos2d/cocos2d-html5.git#Cocos2d-html5-v2.2.2
+bower jquery-ui#1.10.4                             cached git://github.com/components/jqueryui.git#1.10.4
+bower jquery-ui#1.10.4                           validate 1.10.4 against git://github.com/components/jqueryui.git#1.10.4
+bower jquery#1.11.0-beta2                          cached git://github.com/jquery/jquery.git#1.11.0-beta2
+bower jquery#1.11.0-beta2                        validate 1.11.0-beta2 against git://github.com/jquery/jquery.git#1.11.0-beta2
+bower underscore#1.6.0                             cached git://github.com/jashkenas/underscore.git#1.6.0
+bower underscore#1.6.0                           validate 1.6.0 against git://github.com/jashkenas/underscore.git#1.6.0
+bower jquery#>=1.6                                 cached git://github.com/jquery/jquery.git#2.1.1
+bower jquery#>=1.6                               validate 2.1.1 against git://github.com/jquery/jquery.git#>=1.6
+bower sizzle#1.10.12                               cached git://github.com/jquery/sizzle.git#1.10.12
+bower sizzle#1.10.12                             validate 1.10.12 against git://github.com/jquery/sizzle.git#1.10.12
+bower underscore#1.6.0                            install underscore#1.6.0
+
+underscore#1.6.0 public/lib/underscore
+$ git add -A bower.json public/lib/underscore/
+（省略）
+$ git commit
+```
+
+## ユニットテスト
+
+[[How to ユニットテスト|How to ユニットテスト]] のページを参照
+
+とりあえず実行方法
+
+```
+$ npm test
+```
+
+## コーディング規約
+
+命名規則: ClassName, methodName, variableName, CONSTANT
+
+インデント: 半角スペース4個
+
+private変数、メソッドには_をつける。
+
+```
+/**
+ * @private
+ */
+function hoge_() {
+    / ** @private */
+    this.fuga_ = 0;
+}
+```
