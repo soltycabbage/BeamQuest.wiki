@@ -4,7 +4,7 @@
 $ npm install -g grunt-cli bower
 ```
 
-## サーバ再度側 typescript コンパイル方法
+## サーバサイド側 typescript コンパイル方法
 
 下記コマンドを実行する．実行すると watch も走った状態になるので勝手にコンパイルされる． grunt watch との兼ね合いはまだ見てない．
 
