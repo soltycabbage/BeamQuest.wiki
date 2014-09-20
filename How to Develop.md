@@ -77,7 +77,8 @@ $ npm test
 
 spy-js いいよ http://qiita.com/nise_nabe/items/91003e1d45dba2009648
 
-!https://gist.github.com/nise-nabe/aad5e236e70a3769c90a/raw/c97bd0e139378de50207f1e5a2e7172953757a11/fb4f756b.png!
+こんな設定にするとよさげ．（設定の画像）
+https://gist.github.com/nise-nabe/aad5e236e70a3769c90a
 
 ## コーディング規約
 
