@@ -73,6 +73,10 @@ $ git commit
 $ npm test
 ```
 
+## 開発ツール
+
+spy-js いいよ http://qiita.com/nise_nabe/items/91003e1d45dba2009648
+
 ## コーディング規約
 
 命名規則: ClassName, methodName, variableName, CONSTANT
