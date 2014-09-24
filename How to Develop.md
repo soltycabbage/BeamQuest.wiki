@@ -88,7 +88,8 @@ https://gist.github.com/nise-nabe/aad5e236e70a3769c90a
 
 private変数、メソッドにはサフィックスに _ をつける。
 
-JSDoc の型情報は {} で囲む．
+JSDoc の記述は[Closure Compiler](https://developers.google.com/closure/compiler/docs/js-for-compiler)に従う
+また，型情報は {} で囲む．
 
 ```js
 /**
