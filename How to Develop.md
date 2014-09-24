@@ -86,7 +86,9 @@ https://gist.github.com/nise-nabe/aad5e236e70a3769c90a
 
 インデント: 半角スペース4個
 
-private変数、メソッドには_をつける。
+private変数、メソッドにはサフィックスに _ をつける。
+
+JSDoc の型情報は {} で囲む．
 
 ```
 /**
@@ -96,4 +98,9 @@ function hoge_() {
     / ** @private */
     this.fuga_ = 0;
 }
+/**
+ * @extends {cc.Class}
+ */
+bq.SomeClass = cc.Class.extends({
+});
 ```
