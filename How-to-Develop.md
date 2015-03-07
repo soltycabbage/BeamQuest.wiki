@@ -4,21 +4,40 @@
 $ npm install -g grunt-cli bower
 ```
 
-## サーバサイド側 typescript コンパイル方法
+## サーバサイド typescript コンパイル
 
-下記コマンドを実行する．実行すると watch も走った状態になるので勝手にコンパイルされる． grunt watch しとくと下記コマンドも行ってくれるようにしたので grunt watch だけでもいい．
+typescript で書かれたコードを node.js で動かすためにコンパイルして target/ ディレクトリに出力します。
+コンパイルは `npm start` で行うようにしているので単に実行のみしたい場合は `npm start` だけで大丈夫です。
 
-```
-$ grunt ts:build
-```
-
-または
+typescript からコンパイルした javascript が見たいという場合は下記コマンドを実行してビルドしてください。
+やっていることは target/ ディレクトリを出力先として、ts ファイルから js へのコンパイルおよび js ファイルのコピーです。
 
 ```
-$ grunt watch
+$ grunt build
 ```
 
-## クライアントサイド側 js ライブラリ更新方法
+# ライブラリメンテナンス
+
+## サーバサイド js ライブラリ更新方法
+
+インストールについては適宜必要な物をインストールしてください。
+
+アップデートについては下記コマンドで最新でないバージョンを確認することが出来ます。
+
+```
+$ npm outdated
+```
+
+最新でない場合は node.js なので package.json を更新して update などをおこなってください。
+
+david というツールを使うと outdated なライブラリを一気に更新することが出来ます。
+
+```
+$ npm install -g david
+$ david update
+```
+
+## クライアントサイド js ライブラリ更新方法
 
 bower.json のバージョンを新しいものに変えて `bower update` して追加されたファイルごとコミットしてください．
 
